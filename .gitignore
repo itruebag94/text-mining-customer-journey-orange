@@ -1,0 +1,6 @@
+# Excluir la carpeta de datos locales para no sobrecargar el repositorio
+Datos/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
