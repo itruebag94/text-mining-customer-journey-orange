@@ -27,4 +27,7 @@ El flujo de trabajo establece una tubería de procesamiento visual estructurada 
 ## 🧠 Conclusiones Clave del Análisis
 * **Clientes Satisfechos:** Valoran la navegación fluida (*easy navigate*), la rapidez de entregas (*quick delivery*) y la claridad informativa (*clear nutritional info*).
 * **Puntos de Dolor (*Pain Points*):** La fricción no radica en la calidad del producto alimentario, sino en la incertidumbre informativa y la falta de validación de seguridad durante el registro, búsqueda de productos y confirmación de órdenes para pacientes clínicos.
-* **Estrategia
+* **Estrategia Recomendada:** Implementar un *onboarding inteligente* que automatice la personalización nutricional desde el inicio y proporcione bucles de retroalimentación de seguridad médica.
+
+---
+*Nota: Este proyecto forma parte del bloque de Transformación Digital de Procesos de mi programa de Máster. El dataset original se encuentra protegido/ignorado por políticas de tamaño y privacidad.*
